@@ -33,11 +33,8 @@ Each work's production stage is marked with [Feathercount](https://github.com/yo
 
 ### 📂 shared list 传播列表
 
-1. ![Incubating 孵化中](rewrite/LXVF_0001.png) -
+1. ![Incubating 孵化中](rewrite/LXVF_0001.png) 仓央嘉措诗歌
 
 ### 📂 rewrite list 再写作列表
 
 1. ![Incubating 孵化中](rewrite/LXVF_0001.png) -
-
-
-###
