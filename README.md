@@ -1,6 +1,6 @@
 # Mena's Place 芽奈的场所
-A library at the end of the world, keeping public domain works and the notes people left behind. Open-sourced under CC BY 4.0.<br>
-世界尽头的一座图书馆，收藏着公共领域作品，以及被人留下的笔记。在 CC BY 4.0 下开源。
+A library at the end of the world, keeping public domain works and the notes people left behind. Released into the public domain under CC0 1.0. <br>
+世界尽头的一座图书馆，收藏着公共领域作品，以及被人留下的笔记。根据 CC0 1.0 进入公有领域。
 
 ## 🌳 Directory Tree 目录树
 
@@ -13,18 +13,14 @@ A library at the end of the world, keeping public domain works and the notes peo
 **二次创作。** 翻译，改编，注释。
 
 ## 🌱 Open Source 开源共享
-© 2026 yoku7hana. Licensed under CC BY 4.0.<br>
-The works collected here are in the public domain.<br>
-All other text and data are open-sourced under CC BY 4.0.
+Public domain work. 2026 yoku7hana waived all rights to the works under CC0 1.0.<br>
+公有领域作品。2026 yoku7hana 以 CC0 1.0 放弃了所有作品权利。
 
-收录的作品属于公共领域。<br>
-其他文本资料在 CC BY 4.0 下开源。
+Free to use, share, adapt, and use commercially.<br>
+自由使用、传播、修改，以及商业使用。
 
-Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.<br>
-自由使用、传播、修改，以及商业使用。请署名 yoku7hana。
-
-**⚠️ Disclaimer 免责声明**
-The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
+**⚠️ Disclaimer 免责声明**<br>
+The creator (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
 作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
 
 ## 🌿 List 列表
