@@ -1,5 +1,5 @@
 # Mena's Place 芽奈的场所
-A library at the end of the world, keeping public domain works and the notes people left behind. Released into the public domain under CC0 1.0. <br>
+A library at the end of the world, keeping public domain works and the notes people left behind. Released into the public domain under CC0 1.0.<br>
 世界尽头的一座图书馆，收藏着公共领域作品，以及被人留下的笔记。根据 CC0 1.0 进入公有领域。
 
 ## 🌳 Directory Tree 目录树
