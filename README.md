@@ -5,8 +5,8 @@ A library at the end of the world, keeping public domain works and the notes peo
 ## 🌳 Directory Tree 目录树
 
 ### 🌐 shared 传播
-**Public domain works.** Complete text, plain, unaltered.<br>
-**公共领域作品。** 完整原文，纯文本，无改动。
+**Public domain works of the world.** Complete text, plain, unaltered.<br>
+**世界的公有领域作品。** 完整原文，纯文本，无改动。
 
 ### 🪶 rewrite 再写作
 **Derivative works.** Translation, adaptation, annotation.<br>
